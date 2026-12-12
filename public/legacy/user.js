@@ -1,15 +1,15 @@
 // ================= SHOW LOGGED IN USER =================
 
-let loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
+let currentUser = JSON.parse(sessionStorage.getItem("loggedInUser"));
 
-if (loggedInUser) {
+if (currentUser) {
 
     let admin = document.getElementById("admin");
 
     if (admin) {
         admin.innerHTML = `
-            <strong>${loggedInUser.name}</strong>
-            <small>${loggedInUser.role}</small>
+            <strong>${currentUser.name}</strong>
+            <small>${currentUser.role}</small>
         `;
     }
 
@@ -17,7 +17,7 @@ if (loggedInUser) {
     let greeting = document.querySelector(".greeting h3");
 
     if (greeting) {
-        greeting.textContent = "Hello! " + loggedInUser.name;
+        greeting.textContent = "Hello! " + currentUser.name;
     }
 
 }

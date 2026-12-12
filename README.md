@@ -4,7 +4,7 @@ CureSync is a multi-page React/Vite hospital management frontend with a separate
 
 ## 1. Configure MongoDB
 
-1. Create a MongoDB Atlas database and database user.
+1. Create a MongoDB database and database user.
 2. Copy `backend/.env.example` to `backend/.env`.
 3. Put your Atlas connection string in `MONGO_URI`. Keep the real `.env` file private; never paste its password into chat or commit it to Git.
 4. In Atlas Network Access, allow the IP address of the computer running the backend.
@@ -48,4 +48,4 @@ The existing frontend uses `CureSyncDB`, a shared key/value bridge. The backend 
 
 - The uploaded source archive did not include the original backend or its authentication implementation. The included API restores the MongoDB persistence bridge used by the existing frontend; it does **not** turn the current demo login into secure production authentication.
 - Do not use this demo with real patient records or deploy it publicly until server-side authentication, role-based authorization, audit logging, input validation, backups, and privacy/security controls have been implemented and tested.
-- The frontend has existing legacy modules. Features should be tested with test data after connecting a real MongoDB Atlas database.
+- The frontend has existing legacy modules. Features should be tested with test data after connecting a real MongoDB  database.
